@@ -1,0 +1,1489 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chez Céline | Restaurant Familial et Ouvrier à Sarrey</title>
+    <meta name="description" content="Découvrez Chez Céline à Sarrey (52140). Un restaurant familial et ouvrier réputé pour sa cuisine traditionnelle généreuse, ses plats faits maison et son ambiance conviviale.">
+    <meta name="keywords" content="restaurant Sarrey, restaurant familial Sarrey, restaurant ouvrier Haute-Marne, restaurant près de Langres, cuisine familiale Sarrey, restaurant traditionnel Sarrey, Chez Céline Sarrey">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.chezceline-sarrey.fr/">
+    <meta property="og:title" content="Chez Céline | Restaurant Familial et Ouvrier à Sarrey">
+    <meta property="og:description" content="Cuisine généreuse, authentique et sans chichi à Sarrey. Menu complet dans une ambiance chaleureuse. Pensez à réserver !">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&q=80&w=1200">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="Chez Céline | Restaurant Familial et Ouvrier à Sarrey">
+    <meta property="twitter:description" content="Cuisine généreuse, authentique et sans chichi à Sarrey. Menu complet dans une ambiance chaleureuse. Pensez à réserver !">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Styles CSS -->
+    <style>
+        :root {
+            --bg-cream: #faf6f0;
+            --bg-white: #ffffff;
+            --accent-terracotta: #b85032;
+            --accent-terracotta-hover: #9c3f25;
+            --text-deep-brown: #36221c;
+            --text-muted: #614f4a;
+            --beige-warm: #f0e6da;
+            --olive-subtle: #5f694d;
+            --font-serif: 'Fraunces', Georgia, serif;
+            --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
+            --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            --shadow-subtle: 0 4px 20px rgba(54, 34, 28, 0.05);
+            --shadow-md: 0 8px 30px rgba(54, 34, 28, 0.08);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: var(--font-sans);
+            background-color: var(--bg-cream);
+            color: var(--text-deep-brown);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* Liens d'évitement pour l'accessibilité */
+        .skip-link {
+            position: absolute;
+            top: -40px;
+            left: 0;
+            background: var(--accent-terracotta);
+            color: white;
+            padding: 8px;
+            z-index: 100;
+            transition: top 0.2s;
+        }
+        .skip-link:focus {
+            top: 0;
+        }
+
+        /* Typographie */
+        h1, h2, h3, h4 {
+            font-family: var(--font-serif);
+            font-weight: 700;
+            line-height: 1.2;
+        }
+
+        p {
+            font-size: 1.05rem;
+        }
+
+        /* Header & Navigation */
+        .header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background-color: rgba(250, 246, 240, 0.95);
+            backdrop-filter: blur(10px);
+            box-shadow: var(--shadow-subtle);
+            z-index: 1000;
+            transition: var(--transition-smooth);
+            border-bottom: 1px solid rgba(184, 80, 50, 0.1);
+        }
+
+        .header.scrolled {
+            padding: 5px 0;
+            background-color: var(--bg-cream);
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 15px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo-link {
+            text-decoration: none;
+            color: var(--text-deep-brown);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .logo-text {
+            font-family: var(--font-serif);
+            font-size: 1.6rem;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+        }
+
+        .logo-icon {
+            color: var(--accent-terracotta);
+            width: 24px;
+            height: 24px;
+        }
+
+        .nav-menu {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+            list-style: none;
+        }
+
+        .nav-link {
+            text-decoration: none;
+            color: var(--text-deep-brown);
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: var(--transition-smooth);
+            position: relative;
+            padding: 5px 0;
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--accent-terracotta);
+            transition: var(--transition-smooth);
+        }
+
+        .nav-link:hover::after,
+        .nav-link.active::after {
+            width: 100%;
+        }
+
+        .nav-link:hover {
+            color: var(--accent-terracotta);
+        }
+
+        .nav-cta {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background-color: var(--accent-terracotta);
+            color: white;
+            padding: 10px 20px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: var(--transition-smooth);
+            box-shadow: 0 4px 10px rgba(184, 80, 50, 0.2);
+        }
+
+        .nav-cta:hover {
+            background-color: var(--accent-terracotta-hover);
+            transform: translateY(-1px);
+        }
+
+        .menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: 5px;
+            color: var(--text-deep-brown);
+        }
+
+        /* Section Hero */
+        .hero {
+            padding: 140px 20px 80px 20px;
+            min-height: 85vh;
+            display: flex;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1.1fr 0.9fr;
+            gap: 50px;
+            align-items: center;
+            width: 100%;
+        }
+
+        .hero-content {
+            opacity: 0;
+            transform: translateY(20px);
+            animation: fadeInUp 0.8s forwards 0.2s;
+        }
+
+        .hero-badge-container {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background-color: var(--beige-warm);
+            padding: 6px 14px;
+            border-radius: 20px;
+            margin-bottom: 20px;
+        }
+
+        .hero-tagline {
+            font-family: var(--font-serif);
+            color: var(--accent-terracotta);
+            font-size: 1.2rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        .hero-title {
+            font-size: clamp(2.5rem, 5vw, 3.8rem);
+            color: var(--text-deep-brown);
+            margin-bottom: 20px;
+            line-height: 1.1;
+        }
+
+        .hero-desc {
+            font-size: 1.2rem;
+            color: var(--text-muted);
+            margin-bottom: 35px;
+            max-width: 540px;
+        }
+
+        .rating-stars {
+            color: #ffb100;
+            font-size: 1.1rem;
+        }
+
+        .rating-text {
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--text-deep-brown);
+        }
+
+        .btn-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 15px 32px;
+            border-radius: 30px;
+            font-size: 1.05rem;
+            font-weight: 600;
+            text-decoration: none;
+            transition: var(--transition-smooth);
+            cursor: pointer;
+        }
+
+        .btn-primary {
+            background-color: var(--accent-terracotta);
+            color: white;
+            box-shadow: 0 6px 15px rgba(184, 80, 50, 0.25);
+        }
+
+        .btn-primary:hover {
+            background-color: var(--accent-terracotta-hover);
+            transform: translateY(-2px);
+        }
+
+        .btn-secondary {
+            background-color: transparent;
+            color: var(--text-deep-brown);
+            border: 2px solid var(--text-deep-brown);
+        }
+
+        .btn-secondary:hover {
+            background-color: var(--text-deep-brown);
+            color: var(--bg-cream);
+            transform: translateY(-2px);
+        }
+
+        .hero-image-wrapper {
+            position: relative;
+            opacity: 0;
+            transform: scale(0.95);
+            animation: fadeInScale 0.8s forwards 0.4s;
+        }
+
+        .hero-img {
+            width: 100%;
+            height: 500px;
+            object-fit: cover;
+            border-radius: 24px;
+            box-shadow: var(--shadow-md);
+        }
+
+        .hero-card-accent {
+            position: absolute;
+            bottom: -20px;
+            left: -20px;
+            background: var(--olive-subtle);
+            color: white;
+            padding: 20px 25px;
+            border-radius: 16px;
+            box-shadow: var(--shadow-md);
+            max-width: 240px;
+        }
+
+        .hero-card-accent p {
+            font-family: var(--font-serif);
+            font-size: 1.1rem;
+            font-style: italic;
+            line-height: 1.4;
+        }
+
+        /* Sections Générales */
+        section {
+            padding: 90px 20px;
+        }
+
+        .section-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 50px;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .section-tag {
+            color: var(--accent-terracotta);
+            text-transform: uppercase;
+            font-weight: 700;
+            font-size: 0.9rem;
+            letter-spacing: 1.5px;
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        .section-title {
+            font-size: clamp(2rem, 4vw, 2.6rem);
+            color: var(--text-deep-brown);
+        }
+
+        .section-subtitle {
+            font-size: 1.1rem;
+            color: var(--text-muted);
+            margin-top: 15px;
+        }
+
+        /* Section Bienvenue */
+        .bg-white-sect {
+            background-color: var(--bg-white);
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .feature-card {
+            background-color: var(--bg-cream);
+            padding: 40px 30px;
+            border-radius: 20px;
+            transition: var(--transition-smooth);
+            border: 1px solid rgba(54, 34, 28, 0.04);
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .feature-icon-box {
+            width: 50px;
+            height: 50px;
+            background-color: var(--beige-warm);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 25px;
+            color: var(--accent-terracotta);
+        }
+
+        .feature-card h3 {
+            font-size: 1.4rem;
+            margin-bottom: 15px;
+            color: var(--text-deep-brown);
+        }
+
+        .feature-card p {
+            color: var(--text-muted);
+        }
+
+        /* Section Notre Cuisine */
+        .cuisine-layout {
+            display: grid;
+            grid-template-columns: 0.9fr 1.1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .cuisine-img-gallery {
+            position: relative;
+        }
+
+        .cuisine-main-img {
+            width: 100%;
+            height: 480px;
+            object-fit: cover;
+            border-radius: 24px;
+            box-shadow: var(--shadow-md);
+        }
+
+        .cuisine-badge {
+            position: absolute;
+            top: 25px;
+            right: 25px;
+            background-color: var(--bg-cream);
+            padding: 10px 20px;
+            border-radius: 30px;
+            font-weight: 700;
+            font-size: 0.9rem;
+            color: var(--olive-subtle);
+            box-shadow: var(--shadow-subtle);
+            border: 1px solid rgba(0,0,0,0.05);
+        }
+
+        .cuisine-text-content h2 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+
+        .cuisine-intro {
+            font-size: 1.2rem;
+            font-weight: 500;
+            color: var(--accent-terracotta);
+            margin-bottom: 25px;
+        }
+
+        .cuisine-features-list {
+            list-style: none;
+            margin-bottom: 30px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+
+        .cuisine-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-weight: 500;
+        }
+
+        .cuisine-item svg {
+            color: var(--olive-subtle);
+            flex-shrink: 0;
+        }
+
+        .cuisine-note-box {
+            background-color: var(--beige-warm);
+            border-left: 4px solid var(--accent-terracotta);
+            padding: 20px;
+            border-radius: 0 12px 12px 0;
+            margin-bottom: 35px;
+        }
+
+        .cuisine-note-box p {
+            font-size: 0.95rem;
+            color: var(--text-deep-brown);
+            font-style: italic;
+        }
+
+        /* Section Avis */
+        .reviews-summary {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .reviews-big-note {
+            font-family: var(--font-serif);
+            font-size: 3.5rem;
+            font-weight: 700;
+            color: var(--accent-terracotta);
+            line-height: 1;
+        }
+
+        .reviews-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        .review-card {
+            background-color: var(--bg-white);
+            padding: 35px;
+            border-radius: 20px;
+            box-shadow: var(--shadow-subtle);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            border: 1px solid rgba(54, 34, 28, 0.03);
+            position: relative;
+        }
+
+        .review-card::before {
+            content: '“';
+            position: absolute;
+            top: 15px;
+            right: 25px;
+            font-family: var(--font-serif);
+            font-size: 4rem;
+            color: rgba(184, 80, 50, 0.08);
+            line-height: 1;
+        }
+
+        .review-stars {
+            color: #ffb100;
+            margin-bottom: 15px;
+        }
+
+        .review-text {
+            font-style: italic;
+            color: var(--text-deep-brown);
+            margin-bottom: 25px;
+            flex-grow: 1;
+            font-size: 1rem;
+            line-height: 1.5;
+        }
+
+        .review-author {
+            font-weight: 700;
+            font-size: 0.95rem;
+            color: var(--text-muted);
+            border-top: 1px solid var(--bg-cream);
+            padding-top: 15px;
+        }
+
+        /* Section Esprit du Lieu */
+        .esprit {
+            background: linear-gradient(rgba(54, 34, 28, 0.75), rgba(54, 34, 28, 0.75)), url('https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?auto=format&fit=crop&q=80&w=1400') center/cover no-repeat fixed;
+            color: white;
+            text-align: center;
+            padding: 120px 20px;
+        }
+
+        .esprit-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .esprit-title {
+            font-size: clamp(2.2rem, 5vw, 3.2rem);
+            margin-bottom: 25px;
+            color: var(--bg-cream);
+        }
+
+        .esprit-text {
+            font-size: 1.25rem;
+            margin-bottom: 40px;
+            color: rgba(250, 246, 240, 0.9);
+            font-weight: 400;
+        }
+
+        .esprit-keywords {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px 40px;
+            font-family: var(--font-serif);
+            font-size: 1.4rem;
+            font-style: italic;
+            color: var(--beige-warm);
+        }
+
+        .esprit-word {
+            position: relative;
+        }
+
+        .esprit-word:not(:last-child)::after {
+            content: '·';
+            position: absolute;
+            right: -23px;
+            color: var(--accent-terracotta);
+        }
+
+        /* Section Infos Pratiques & Carte */
+        .infos-layout {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+        }
+
+        .infos-card {
+            background-color: var(--bg-white);
+            padding: 40px;
+            border-radius: 24px;
+            box-shadow: var(--shadow-subtle);
+        }
+
+        .info-row-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin-bottom: 35px;
+        }
+
+        .info-block {
+            display: flex;
+            gap: 15px;
+        }
+
+        .info-icon {
+            color: var(--accent-terracotta);
+            flex-shrink: 0;
+            margin-top: 3px;
+        }
+
+        .info-block h3 {
+            font-family: var(--font-sans);
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            color: var(--text-muted);
+            margin-bottom: 5px;
+        }
+
+        .info-block p {
+            font-size: 1.05rem;
+            font-weight: 600;
+            color: var(--text-deep-brown);
+        }
+
+        .info-block.full-width {
+            grid-column: span 2;
+        }
+
+        .map-wrapper {
+            background-color: var(--bg-white);
+            border-radius: 24px;
+            overflow: hidden;
+            box-shadow: var(--shadow-subtle);
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+            min-height: 450px;
+            border: 1px solid rgba(0,0,0,0.02);
+        }
+
+        .map-placeholder {
+            flex-grow: 1;
+            background: linear-gradient(135deg, #e8dfd5 0%, #f3ede6 100%);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 40px;
+            text-align: center;
+            position: relative;
+        }
+
+        /* Motif carte routière stylisé en CSS absolu */
+        .map-bg-lines {
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 100%;
+            opacity: 0.15;
+            pointer-events: none;
+        }
+
+        .map-info-overlay {
+            position: relative;
+            z-index: 2;
+            max-width: 320px;
+        }
+
+        .map-title {
+            font-size: 1.5rem;
+            margin-bottom: 8px;
+        }
+
+        .map-address {
+            font-size: 1rem;
+            color: var(--text-muted);
+            margin-bottom: 25px;
+        }
+
+        /* CTA Final */
+        .cta-final {
+            background-color: var(--beige-warm);
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .cta-final::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(184,80,50,0.03) 0%, transparent 60%);
+            pointer-events: none;
+        }
+
+        .cta-inner {
+            max-width: 750px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 2;
+        }
+
+        .cta-inner h2 {
+            font-size: clamp(2rem, 4vw, 2.8rem);
+            margin-bottom: 20px;
+            color: var(--text-deep-brown);
+        }
+
+        .cta-inner p {
+            font-size: 1.2rem;
+            color: var(--text-muted);
+            margin-bottom: 35px;
+        }
+
+        /* Footer */
+        .footer {
+            background-color: var(--text-deep-brown);
+            color: rgba(250, 246, 240, 0.8);
+            padding: 70px 20px 30px 20px;
+            font-size: 0.95rem;
+        }
+
+        .footer-grid {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr 1fr;
+            gap: 50px;
+            border-bottom: 1px solid rgba(250, 246, 240, 0.1);
+            padding-bottom: 40px;
+            margin-bottom: 30px;
+        }
+
+        .footer-brand h2 {
+            color: var(--bg-cream);
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+        }
+
+        .footer-brand p {
+            font-size: 0.95rem;
+            max-width: 300px;
+            color: rgba(250, 246, 240, 0.6);
+        }
+
+        .footer-heading {
+            font-family: var(--font-sans);
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--bg-cream);
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+
+        .footer-links {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 12px;
+        }
+
+        .footer-links a {
+            color: rgba(250, 246, 240, 0.7);
+            text-decoration: none;
+            transition: var(--transition-smooth);
+        }
+
+        .footer-links a:hover {
+            color: var(--accent-terracotta);
+            padding-left: 5px;
+        }
+
+        .footer-contact-item {
+            display: flex;
+            gap: 12px;
+            margin-bottom: 15px;
+            align-items: flex-start;
+        }
+
+        .footer-contact-item svg {
+            color: var(--accent-terracotta);
+            flex-shrink: 0;
+            margin-top: 2px;
+        }
+
+        .footer-bottom {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            color: rgba(250, 246, 240, 0.4);
+            font-size: 0.85rem;
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeInScale {
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+        /* Menu Mobile Responsive */
+        .menu-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: var(--bg-cream);
+            z-index: 999;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            transform: translateY(-100%);
+            transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .menu-overlay.open {
+            transform: translateY(0);
+        }
+
+        .menu-overlay .nav-menu {
+            flex-direction: column;
+            gap: 25px;
+            margin-bottom: 40px;
+            text-align: center;
+        }
+
+        .menu-overlay .nav-link {
+            font-size: 1.5rem;
+        }
+
+        body.menu-open {
+            overflow: hidden;
+        }
+
+        /* Breakpoints Media Queries */
+        @media (max-width: 1024px) {
+            .hero-container {
+                grid-template-columns: 1fr;
+                gap: 40px;
+                text-align: center;
+            }
+            .hero-content {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+            }
+            .hero-desc {
+                margin-left: auto;
+                margin-right: auto;
+            }
+            .btn-group {
+                justify-content: center;
+            }
+            .hero-image-wrapper {
+                max-width: 600px;
+                margin: 0 auto;
+                width: 100%;
+            }
+            .hero-img {
+                height: 400px;
+            }
+            .features-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .cuisine-layout {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+            .cuisine-img-gallery {
+                order: 2;
+                max-width: 600px;
+                margin: 0 auto;
+                width: 100%;
+            }
+            .reviews-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .infos-layout {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .nav-menu-desktop, .nav-cta-desktop {
+                display: none;
+            }
+            .menu-toggle {
+                display: block;
+                z-index: 1001;
+            }
+            .features-grid {
+                grid-template-columns: 1fr;
+            }
+            .reviews-grid {
+                grid-template-columns: 1fr;
+            }
+            .info-row-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+            .info-block.full-width {
+                grid-column: span 1;
+            }
+            .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 35px;
+            }
+            .esprit-keywords {
+                flex-direction: column;
+                gap: 10px;
+            }
+            .esprit-word::after {
+                display: none !important;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <a href="#main-content" class="skip-link">Passer au contenu principal</a>
+
+    <!-- Header / Navigation -->
+    <header class="header" id="header">
+        <div class="nav-container">
+            <a href="#accueil" class="logo-link" aria-label="Chez Céline - Retour à l'accueil">
+                <svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/>
+                    <path d="M12 6v6l4 2"/>
+                </svg>
+                <span class="logo-text">CHEZ CÉLINE</span>
+            </a>
+
+            <!-- Menu Desktop -->
+            <ul class="nav-menu nav-menu-desktop">
+                <li><a href="#accueil" class="nav-link active">Accueil</a></li>
+                <li><a href="#restaurant" class="nav-link">Le restaurant</a></li>
+                <li><a href="#cuisine" class="nav-link">Notre cuisine</a></li>
+                <li><a href="#avis" class="nav-link">Avis</a></li>
+                <li><a href="#infos" class="nav-link">Infos pratiques</a></li>
+            </ul>
+
+            <a href="tel:0325903399" class="nav-cta nav-cta-desktop">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                Appeler pour réserver
+            </a>
+
+            <!-- Bouton Hamburger Mobile -->
+            <button class="menu-toggle" id="menu-toggle" aria-label="Ouvrir le menu de navigation" aria-expanded="false">
+                <svg id="hamburger-icon" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+            </button>
+        </div>
+    </header>
+
+    <!-- Overlay Menu Mobile -->
+    <div class="menu-overlay" id="menu-overlay">
+        <ul class="nav-menu">
+            <li><a href="#accueil" class="nav-link mobile-nav-link">Accueil</a></li>
+            <li><a href="#restaurant" class="nav-link mobile-nav-link">Le restaurant</a></li>
+            <li><a href="#cuisine" class="nav-link mobile-nav-link">Notre cuisine</a></li>
+            <li><a href="#avis" class="nav-link mobile-nav-link">Avis</a></li>
+            <li><a href="#infos" class="nav-link mobile-nav-link">Infos pratiques</a></li>
+        </ul>
+        <a href="tel:0325903399" class="nav-cta" style="padding: 14px 28px; font-size: 1.1rem;">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Appeler pour réserver
+        </a>
+    </div>
+
+    <main id="main-content">
+        
+        <!-- Hero Section -->
+        <section id="accueil" class="hero">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <span class="hero-tagline">Chez Céline</span>
+                    <h1 class="hero-title">Une cuisine familiale, généreuse et sans chichi</h1>
+                    <p class="hero-desc">À Sarrey, Chez Céline vous accueille dans une ambiance chaleureuse et conviviale pour partager une cuisine simple, généreuse et authentique.</p>
+                    
+                    <div class="hero-badge-container">
+                        <div class="rating-stars">★★★★★</div>
+                        <span class="rating-text"><strong>4,8/5</strong> · 44 avis Google</span>
+                    </div>
+
+                    <div class="btn-group">
+                        <a href="tel:0325903399" class="btn btn-primary">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            Réserver par téléphone
+                        </a>
+                        <a href="https://www.google.com/maps/dir/?api=1&destination=Chez+Celine+2+Rue+Foncemene+52140+Sarrey" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                            Voir l'itinéraire
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-image-wrapper">
+                    <!-- Image représentative libre de droits évoquant une ambiance chaleureuse et traditionnelle de terroir -->
+                    <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&q=80&w=800" alt="Plat traditionnel et généreux dans un esprit de cuisine familiale" class="hero-img">
+                    <div class="hero-card-accent">
+                        <p>« Un petit restaurant qui vaut le détour à Sarrey, réputé pour ses plats copieux. »</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Bienvenue -->
+        <section id="restaurant" class="bg-white-sect">
+            <div class="section-inner">
+                <div class="section-header">
+                    <span class="section-tag">Bienvenue</span>
+                    <h2 class="section-title">Ici, on vient comme on est</h2>
+                    <p class="section-subtitle">Chez Céline, pas de chichi : on vient pour bien manger, passer un bon moment et profiter d'une ambiance chaleureuse.</p>
+                </div>
+
+                <p style="text-align: center; max-width: 800px; margin: -20px auto 50px auto; font-size: 1.15rem; color: var(--text-deep-brown);">
+                    Une cuisine familiale, des assiettes généreuses et un accueil convivial : Chez Céline est une adresse authentique où l'on se sent rapidement comme chez soi.
+                </p>
+
+                <div class="features-grid">
+                    <!-- Carte 1 -->
+                    <div class="feature-card">
+                        <div class="feature-icon-box">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                        </div>
+                        <h3>Cuisine généreuse</h3>
+                        <p>Des plats copieux et savoureux, préparés avec amour dans le pur esprit d'une cuisine familiale de village.</p>
+                    </div>
+                    <!-- Carte 2 -->
+                    <div class="feature-card">
+                        <div class="feature-icon-box">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+                        </div>
+                        <h3>Ambiance conviviale</h3>
+                        <p>Un lieu de vie et de rencontre chaleureux où les habitués et les voyageurs prennent le temps de partager.</p>
+                    </div>
+                    <!-- Carte 3 -->
+                    <div class="feature-card">
+                        <div class="feature-icon-box">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"></rect><line x1="12" y1="4" x2="12" y2="20"></line></svg>
+                        </div>
+                        <h3>Rapport qualité-prix</h3>
+                        <p>Une cuisine authentique et très accessible, avec un prix moyen par personne situé entre 10€ et 20€.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Notre Cuisine -->
+        <section id="cuisine">
+            <div class="section-inner">
+                <div class="cuisine-layout">
+                    <div class="cuisine-img-gallery">
+                        <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092?auto=format&fit=crop&q=80&w=800" alt="Ambiance de table conviviale avec une cuisine traditionnelle réconfortante" class="cuisine-main-img">
+                        <div class="cuisine-badge">Fait Maison</div>
+                    </div>
+                    <div class="cuisine-text-content">
+                        <span class="section-tag">Au menu</span>
+                        <h2 class="section-title">Une cuisine qui fait plaisir</h2>
+                        <p class="cuisine-intro">Entrée, plat, fromage, dessert, café… Ici, la générosité se retrouve aussi bien dans l'assiette que dans l'accueil.</p>
+                        
+                        <p style="margin-bottom: 25px; color: var(--text-muted);">
+                            Inspiré de l'esprit convivial des restaurants ouvriers et locaux, notre établissement met un point d'honneur à proposer des formules rassasiantes et savoureuses adaptées à tous.
+                        </p>
+
+                        <ul class="cuisine-features-list">
+                            <li class="cuisine-item">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                Cuisine familiale
+                            </li>
+                            <li class="cuisine-item">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                Portions copieuses
+                            </li>
+                            <li class="cuisine-item">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                Plats traditionnels
+                            </li>
+                            <li class="cuisine-item">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                Desserts gourmands
+                            </li>
+                        </ul>
+
+                        <div class="cuisine-note-box">
+                            <p><strong>Note importante :</strong> Les menus et plats du jour peuvent varier au quotidien selon le marché et l'inspiration. Pour connaître l'offre du moment, contactez directement le restaurant.</p>
+                        </div>
+
+                        <a href="tel:0325903399" class="btn btn-primary">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            Appeler Chez Céline
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Témoignages -->
+        <section id="avis" class="bg-white-sect">
+            <div class="section-inner">
+                <div class="section-header">
+                    <span class="section-tag">Avis clients</span>
+                    <h2 class="section-title">Une adresse que les clients recommandent</h2>
+                </div>
+
+                <div class="reviews-summary">
+                    <div class="reviews-big-note">4,8 / 5</div>
+                    <div class="review-stars" style="margin-top: 5px; font-size: 1.4rem;">★★★★★</div>
+                    <p style="color: var(--text-muted); font-weight: 600; margin-top: 5px;">Moyenne basée sur 44 avis Google</p>
+                </div>
+
+                <div class="reviews-grid">
+                    <!-- Avis 1 -->
+                    <div class="review-card">
+                        <div>
+                            <div class="review-stars">★★★★★</div>
+                            <p class="review-text">« Très bonne ambiance, repas complet (entrée, plat, fromage, dessert, café) pour un prix très modique. Je le conseille vivement. Pensez à réserver !!! »</p>
+                        </div>
+                        <div class="review-author">— Thierry Sessa</div>
+                    </div>
+                    <!-- Avis 2 -->
+                    <div class="review-card">
+                        <div>
+                            <div class="review-stars">★★★★★</div>
+                            <p class="review-text">« Une cuisine et une ambiance familiale. Pas de chichi et c'est parfait. Nous avons très bien mangé et rencontré de belles personnes. »</p>
+                        </div>
+                        <div class="review-author">— Anne Di Benedetto</div>
+                    </div>
+                    <!-- Avis 3 -->
+                    <div class="review-card">
+                        <div>
+                            <div class="review-stars">★★★★★</div>
+                            <p class="review-text">« Petit restaurant ouvrier avec des plats bons et copieux. Repas familial fait maison, patron, patronne et serveuse efficaces et sympathiques. Ce petit restaurant vaut le détour. »</p>
+                        </div>
+                        <div class="review-author">— J & V</div>
+                    </div>
+                </div>
+
+                <div style="text-align: center; margin-top: 45px;">
+                    <span style="font-size: 0.95rem; color: var(--text-muted); font-style: italic; display: block; margin-bottom: 10px;">Avis authentiques issus de notre fiche locale Google Maps</span>
+                    <a href="https://www.google.com/maps/place/Chez+Celine/@47.9942761,5.4283838,17z/data=!4m8!3m7!1s0x47ec21a221f06f53:0x4d3fe270bba6ebbe!8m2!3d47.9942761!4d5.4309587!9m1!1b1!16s%2Fg%2F11b7ckm3p4?entry=ttu" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" style="padding: 12px 28px; font-size: 0.95rem;">
+                        Consulter les avis sur Google
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section L'Esprit du Lieu (Grand visuel d'impact) -->
+        <section class="esprit">
+            <div class="esprit-content">
+                <h2 class="esprit-title">Une vraie adresse de village</h2>
+                <p class="esprit-text">Chez Céline, on vient pour manger, mais on repart souvent avec le sourire. L'ambiance familiale, les assiettes généreuses et la simplicité du lieu font tout le charme de cette adresse incontournable à Sarrey.</p>
+                <div class="esprit-keywords">
+                    <span class="esprit-word">Authentique</span>
+                    <span class="esprit-word">Familial</span>
+                    <span class="esprit-word">Généreux</span>
+                    <span class="esprit-word">Convivial</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Infos Pratiques & Localisation -->
+        <section id="infos">
+            <div class="section-inner">
+                <div class="section-header">
+                    <span class="section-tag">Venir nous voir</span>
+                    <h2 class="section-title">Informations pratiques</h2>
+                </div>
+
+                <div class="infos-layout">
+                    <!-- Bloc Infos texte -->
+                    <div class="infos-card">
+                        <div class="info-row-grid">
+                            <div class="info-block full-width">
+                                <div class="info-icon">
+                                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                                </div>
+                                <div>
+                                    <h3>Adresse</h3>
+                                    <p>2 Rue Foncemene<br>52140 Sarrey, France</p>
+                                </div>
+                            </div>
+
+                            <div class="info-block">
+                                <div class="info-icon">
+                                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                                </div>
+                                <div>
+                                    <h3>Téléphone</h3>
+                                    <p><a href="tel:0325903399" style="color: inherit; text-decoration: none;">03 25 90 33 99</a></p>
+                                </div>
+                            </div>
+
+                            <div class="info-block">
+                                <div class="info-icon">
+                                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"></rect><line x1="12" y1="4" x2="12" y2="20"></line></svg>
+                                </div>
+                                <div>
+                                    <h3>Prix moyen</h3>
+                                    <p>10 – 20 € par personne</p>
+                                </div>
+                            </div>
+
+                            <div class="info-block">
+                                <div class="info-icon">
+                                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                                </div>
+                                <div>
+                                    <h3>Services</h3>
+                                    <p>Repas sur place<br><span style="font-size: 0.9rem; font-weight: normal; color: var(--text-muted);">Pas de livraison</span></p>
+                                </div>
+                            </div>
+
+                            <div class="info-block">
+                                <div class="info-icon">
+                                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                                </div>
+                                <div>
+                                    <h3>Horaires</h3>
+                                    <p>Ouverture dès 08:00 le lundi<br><span style="font-size: 0.9rem; font-weight: normal; color: var(--text-muted); font-style: italic;">Appeler pour confirmation</span></p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div style="border-top: 1px solid var(--bg-cream); padding-top: 25px; margin-top: 10px;">
+                            <p style="font-size: 0.95rem; color: var(--text-muted); margin-bottom: 20px; font-style: italic;">
+                                💡 Le restaurant étant particulièrement prisé des habitués et des travailleurs locaux, il est vivement recommandé de téléphoner pour réserver votre table.
+                            </p>
+                            <div class="btn-group">
+                                <a href="tel:0325903399" class="btn btn-primary" style="padding: 12px 24px; font-size: 0.95rem;">
+                                    Appeler pour réserver
+                                </a>
+                                <a href="https://www.google.com/maps/dir/?api=1&destination=Chez+Celine+2+Rue+Foncemene+52140+Sarrey" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" style="padding: 12px 24px; font-size: 0.95rem;">
+                                    Obtenir l'itinéraire
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Bloc Carte descriptive stylisée -->
+                    <div class="map-wrapper">
+                        <div class="map-placeholder">
+                            <div class="map-bg-lines">
+                                <!-- Tracés géométriques simulant un plan de village élégant -->
+                                <svg width="100%" height="100%">
+                                    <line x1="0" y1="100" x2="600" y2="100" stroke="#36221c" stroke-width="6"/>
+                                    <line x1="200" y1="0" x2="200" y2="500" stroke="#36221c" stroke-width="4"/>
+                                    <line x1="0" y1="350" x2="600" y2="250" stroke="#36221c" stroke-width="3"/>
+                                    <circle cx="200" cy="280" r="40" fill="none" stroke="#36221c" stroke-width="2" stroke-dasharray="5,5"/>
+                                </svg>
+                            </div>
+                            <div class="map-info-overlay">
+                                <div style="width: 54px; height: 54px; background-color: var(--accent-terracotta); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px auto; box-shadow: var(--shadow-md);">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                                </div>
+                                <h3 class="map-title">CHEZ CÉLINE</h3>
+                                <p class="map-address">2 Rue Foncemene, 52140 Sarrey</p>
+                                <a href="https://www.google.com/maps/place/Chez+Celine/@47.9942761,5.4283838,17z/data=!3m1!4b1!4m6!3m5!1s0x47ec21a221f06f53:0x4d3fe270bba6ebbe!8m2!3d47.9942761!4d5.4309587!16s%2Fg%2F11b7ckm3p4?entry=ttu" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="width: 100%;">
+                                    Ouvrir dans Google Maps
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section CTA Final -->
+        <section class="cta-final">
+            <div class="section-inner cta-inner">
+                <h2>Envie d'une cuisine généreuse et d'un moment convivial ?</h2>
+                <p>Réservez dès maintenant votre table par téléphone pour vous assurer une place Chez Céline à Sarrey.</p>
+                <div class="btn-group">
+                    <a href="tel:0325903399" class="btn btn-primary" style="font-size: 1.1rem; padding: 16px 36px;">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                        03 25 90 33 99
+                    </a>
+                    <a href="https://www.google.com/maps/dir/?api=1&destination=Chez+Celine+2+Rue+Foncemene+52140+Sarrey" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" style="font-size: 1.1rem; padding: 16px 36px;">
+                        Calculer l'itinéraire
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <h2>CHEZ CÉLINE</h2>
+                <p>Restaurant familial et ouvrier au cœur du village de Sarrey. Une cuisine authentique du terroir, généreuse et sans chichi.</p>
+            </div>
+            <div>
+                <h3 class="footer-heading">Navigation</h3>
+                <ul class="footer-links">
+                    <li><a href="#accueil">Accueil</a></li>
+                    <li><a href="#restaurant">Le restaurant</a></li>
+                    <li><a href="#cuisine">Notre cuisine</a></li>
+                    <li><a href="#avis">Avis</a></li>
+                    <li><a href="#infos">Infos pratiques</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3 class="footer-heading">Contact & Accès</h3>
+                <div class="footer-contact-item">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                    <span>2 Rue Foncemene,<br>52140 Sarrey, France</span>
+                </div>
+                <div class="footer-contact-item">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                    <span>03 25 90 33 99</span>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Chez Céline — Tous droits réservés.</p>
+            <p>Adresse locale authentique en Haute-Marne.</p>
+        </div>
+    </footer>
+
+    <!-- Script JavaScript -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const header = document.getElementById('header');
+            const menuToggle = document.getElementById('menu-toggle');
+            const menuOverlay = document.getElementById('menu-overlay');
+            const mobileLinks = document.querySelectorAll('.mobile-nav-link');
+            const navLinks = document.querySelectorAll('.nav-link');
+            const sections = document.querySelectorAll('section[id]');
+
+            // Changement d'apparence du header au défilement
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 50) {
+                    header.classList.add('scrolled');
+                } else {
+                    header.classList.remove('scrolled');
+                }
+
+                // Highlight de la navigation active en fonction du scroll
+                let currentSectionId = '';
+                sections.forEach(section => {
+                    const sectionTop = section.offsetTop - 120;
+                    if (window.scrollY >= sectionTop) {
+                        currentSectionId = section.getAttribute('id');
+                    }
+                });
+
+                navLinks.forEach(link => {
+                    link.classList.remove('active');
+                    if (link.getAttribute('href') === `#${currentSectionId}`) {
+                        link.classList.add('active');
+                    }
+                });
+            });
+
+            // Gestion du menu mobile hamburger
+            const toggleMenu = () => {
+                const isOpen = menuOverlay.classList.contains('open');
+                menuOverlay.classList.toggle('open');
+                document.body.classList.toggle('menu-open');
+                menuToggle.setAttribute('aria-expanded', !isOpen);
+                
+                if(!isOpen) {
+                    document.getElementById('hamburger-icon').innerHTML = '<line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line>';
+                } else {
+                    document.getElementById('hamburger-icon').innerHTML = '<line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line>';
+                }
+            };
+
+            menuToggle.addEventListener('click', toggleMenu);
+
+            // Fermeture du menu mobile au clic sur un lien d'ancre
+            mobileLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    if (menuOverlay.classList.contains('open')) {
+                        toggleMenu();
+                    }
+                });
+            });
+        });
+    </script>
+
+    <!-- Données structurées JSON-LD Schema.org -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Restaurant",
+      "name": "Chez Céline",
+      "image": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&q=80&w=1200",
+      "telePhone": "03 25 90 33 99",
+      "priceRange": "10€-20€",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "2 Rue Foncemene",
+        "addressLocality": "Sarrey",
+        "postalCode": "52140",
+        "addressCountry": "FR"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 47.9942761,
+        "longitude": 5.4309587
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.8",
+        "reviewCount": "44"
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Monday",
+          "opens": "08:00"
+        }
+      ],
+      "servesCuisine": "Française, Familiale",
+      "acceptsReservations": "true"
+    }
+    </script>
+
+</body>
+</html>
